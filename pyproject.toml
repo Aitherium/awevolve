@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Point an agent at a file and a command that scores it, and watch it improve — keeping every version and the score it earned."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 # No dependencies, and that is a feature. The agent is a COMMAND you configure
 # (stdin: prompt, stdout: the new file), so this works with any coding agent
